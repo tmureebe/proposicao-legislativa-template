@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="400" viewBox="0 0 740 400" role="img" aria-labelledby="titulo"><title id="titulo">Três etapas no GitHub para publicar uma minuta</title><rect width="740" height="400" fill="#f5f7f1"/><g font-family="sans-serif" fill="#143c34">
+<text x="26" y="34" font-size="22" font-weight="bold">Do modelo à publicação</text>
+<g fill="white" stroke="#8ba59b"><rect x="24" y="54" width="692" height="94" rx="8"/><rect x="24" y="165" width="692" height="94" rx="8"/><rect x="24" y="276" width="692" height="94" rx="8"/></g>
+<g font-size="20" font-weight="bold"><text x="45" y="87">1. Criar na sua conta</text><text x="45" y="198">2. Editar os arquivos</text><text x="45" y="309">3. Adicionar o tópico</text></g>
+<g font-size="17"><text x="45" y="124">Use this template  →  Create a new repository  →  Public</text><text x="45" y="235">Code  →  texto.md e proposicao.json  →  ✎  →  Commit changes</text><text x="45" y="346">About  ⚙  →  Topics  →  proposicao-legislativa-br  →  Save changes</text></g></g></svg>
