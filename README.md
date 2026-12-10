@@ -4,11 +4,13 @@ Use este modelo para manter **uma proposição por repositório**, com autoria, 
 
 **[Abrir o guia ilustrado para a primeira publicação](docs/guia.md)**
 
+Use o [gerador de fichas](https://tmureebe.github.io/catalogo-legislativo-brasil/gerador.html) para preencher ou importar os metadados e obter o arquivo `proposicao.json` no navegador. O exemplo principal descreve um projeto de lei. Veja também uma [ficha de exemplo para uma PEC](docs/exemplo-pec.json).
+
 | Arquivo | O que editar |
 |---|---|
 | `texto.md` | Texto integral, artigos e justificação. |
 | `proposicao.json` | Título, ementa, autor, tema, tipo, esfera, situação e versão do esquema. |
-| `schema.json` | Contrato JSON Schema v1 usado pelos catálogos. Consulte as opções aceitas antes de editar os metadados. |
+| `schema.json` | Contrato JSON Schema v1 usado pelos catálogos. Lista as opções apresentadas no gerador e mantém a aceitação das fichas v1 com a antiga grafia de PEC. |
 
 Cada commit registra uma versão. Para testar em um computador, execute `python3 validar.py` na pasta do repositório. O mesmo comando roda na aba **Actions** a cada edição. Use **Issues** para discutir o texto e **Pull requests** para propor alterações. Quem preferir outra redação pode manter um **fork** e decidir se deseja catalogá-lo.
 
